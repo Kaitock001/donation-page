@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<title>Support Me</title>
+<style>
+:root{--bg:#f7f7f5;--surface:#fff;--text:#20211f;--muted:#777a73;--border:#e8e9e3;--radius:20px}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(100% - 32px,820px);margin:0 auto;padding:64px 0 44px}
+header{text-align:center;margin-bottom:34px}
+.eyebrow{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+h1{margin:0;font-size:clamp(34px,6vw,48px);letter-spacing:-.05em;line-height:1.08;font-weight:680}
+.intro{max-width:430px;margin:13px auto 0;color:var(--muted);font-size:14px;line-height:1.65}
+.payments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.payment{padding:22px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);text-align:center}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;margin-bottom:18px}
+.bank{font-size:16px;font-weight:700}.country{margin-top:4px;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.currency{border:1px solid var(--border);border-radius:999px;padding:6px 10px;color:var(--muted);font-size:11px;font-weight:700}
+.qr{width:100%;max-width:310px;height:auto;display:block;margin:0 auto;border-radius:10px}
+.hint{color:var(--muted);font-size:12px;margin:14px 0 0}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+@media(max-width:620px){main{padding-top:42px}.payments{grid-template-columns:1fr;max-width:390px;margin:0 auto}.payment{padding:18px}.qr{max-width:280px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">Thank you for your support</div>
+<h1>Support Me</h1>
+<p class="intro">Choose the payment method that works for you. Scan the QR code with a compatible banking app.</p>
+</header>
+<section class="payments" aria-label="Donation payment methods">
+<article class="payment">
+<div class="topline"><div><div class="bank">BCEL One</div><div class="country">Laos</div></div><span class="currency">LAK</span></div>
+<img class="qr" src="bcel-lak.webp" alt="BCEL One Lao Kip payment QR code">
+<p class="hint">Lao Kip · LAK</p>
+</article>
+<article class="payment">
+<div class="topline"><div><div class="bank">VietQR · Sacombank</div><div class="country">Vietnam</div></div><span class="currency">VND</span></div>
+<img class="qr" src="vietqr-vnd.webp" alt="VietQR Vietnamese Dong payment QR code">
+<p class="hint">Vietnamese Dong · VND</p>
+</article>
+</section>
+<footer>Thank you — every contribution is appreciated.</footer>
+</main>
+</body>
+</html>
